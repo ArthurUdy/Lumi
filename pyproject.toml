@@ -1,0 +1,7 @@
+[project]
+name = "lumi"
+version = "0.0.1"
+description = "Exercises and experiments in character-level language modeling"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = []

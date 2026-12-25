@@ -1,0 +1,16 @@
+# Proposed v0.1 settings. Replace the vocabulary estimate after tokenization.
+[model]
+architecture = "decoder-only"
+tokenizer = "character"
+vocab_size = 4000
+context_length = 256
+embedding_dim = 256
+num_layers = 6
+num_heads = 8
+head_dim = 32
+ffn_dim = 1024
+activation = "gelu"
+normalization = "pre-layernorm"
+dropout = 0.1
+position_encoding = "learned-absolute"
+tie_weights = true
