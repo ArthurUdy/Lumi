@@ -10,14 +10,20 @@ The repository contains the project layout, a draft model configuration and a co
 
 ## Getting started
 
-Use Python 3.12. The initial check runs on CPU with the standard library.
+Python 3.13 is recommended for development. If you already have Python 3.12 or later, use that installation. The initial CPU check uses only the standard library.
 
 ```bash
 git clone https://github.com/ArthurUdy/Lumi.git
 cd Lumi
-python3.12 -m venv .venv
+python3 --version
+python3 -m unittest discover -s tests -v
+```
+
+Before installing third-party dependencies, create a virtual environment with the same interpreter. On Debian, install `python3-venv` if needed.
+
+```bash
+python3 -m venv .venv
 source .venv/bin/activate
-python -m unittest discover -s tests -v
 ```
 
 ## Repository guide
